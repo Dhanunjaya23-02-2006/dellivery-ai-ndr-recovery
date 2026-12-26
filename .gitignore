@@ -1,0 +1,19 @@
+# Dependencies & Build
+node_modules/
+dist/
+build/
+.vite/
+*.tsbuildinfo
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# Dataset (local development and evaluation only - never upload raw PII dataset)
+dataset/
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
