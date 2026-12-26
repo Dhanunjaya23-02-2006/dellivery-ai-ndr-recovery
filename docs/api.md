@@ -8,6 +8,7 @@ Base prefix: `/api` (plus `/health` root health probe).
 
 | Method | Path | Body / Query | Description |
 |---|---|---|---|
+| `GET` | `/ping` | — | Lightweight keep-alive probe (does not query Neon/Redis) |
 | `GET` | `/health` | — | Live DB (Neon), Redis (Upstash), and AI provider health |
 | `GET` | `/api/settings` | — | Non-secret settings, AI provider/model, PII salt flag, INR cost model, rate-limit status |
 | `PATCH` | `/api/settings` | `{ costModel?, runtimePreferences? }` | Update runtime preferences and cost assumptions |
